@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#130c0a">
+<title>Lời bài hát ATVNCG</title>
+<style>
+:root{color-scheme:dark;--bg:#130c0a;--panel:#251713;--line:#62402d;--ink:#fff8ed;--muted:#dfc0a9;--gold:#ffd28b;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse 700px 330px at 50% 0,#653016,transparent),var(--bg);color:var(--ink)}
+main{width:min(100%,650px);margin:auto;padding:max(24px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+header{padding:18px 0 23px}.show-logo{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}h1{font:700 clamp(2.4rem,11vw,4.25rem)/1.05 Georgia,serif;margin:.35em 0 0}
+.search{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:0 12px;color:var(--gold)}.search:focus-within{border-color:var(--gold)}input{width:100%;min-width:0;height:54px;background:transparent;border:0;color:var(--ink);font:inherit;outline:none}input::placeholder{color:var(--muted)}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#clear{border:0;background:none;min-height:44px;min-width:44px;color:var(--muted);font-size:1.3rem}#count{color:var(--muted);font-size:.875rem;margin:24px 0 10px}ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.song{width:100%;display:flex;align-items:center;gap:12px;text-align:left;border:1px solid var(--line);border-radius:13px;background:var(--panel);min-height:58px;padding:9px 12px}.song:hover{border-color:var(--gold)}.note{color:var(--gold);background:#41251a;display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:9px}.name{font-weight:650;overflow-wrap:anywhere}.version{display:block;color:var(--muted);font-size:.8rem;font-weight:400;margin-top:3px}.chevron{margin-left:auto;color:var(--muted);font-size:1.4rem}
+.back{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 14px;background:var(--panel);color:var(--gold)}h2{font:700 clamp(1.9rem,8vw,3.2rem)/1.15 Georgia,serif;overflow-wrap:anywhere;margin:24px 0 12px}.lyrics{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1.0625rem;line-height:1.7;padding:16px 0;border-top:1px solid var(--line);margin-top:20px}.empty{color:var(--muted);line-height:1.6}[hidden]{display:none!important}
+</style>
+<script defer src="app.js"></script>
+</head>
+<body><main>
+<section id="catalog">
+<header><img class="show-logo" src="atvncg-2026-bia.webp" width="550" height="309" alt="Anh Trai Vượt Ngàn Chông Gai 2026"><h1>Lời bài hát</h1></header>
+<div class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" aria-label="Tìm theo tên bài hát" placeholder="Nhập tên bài hát…" autocomplete="off"><button id="clear" aria-label="Xóa tìm kiếm" hidden>×</button></div>
+<p id="count" role="status">Đang tải danh sách bài hát…</p><ul id="results"></ul>
+</section>
+<section id="reader" hidden>
+<button id="back" class="back">Về danh sách</button>
+<h2 id="title" tabindex="-1"></h2><div id="version" class="version"></div><div id="lyrics" class="lyrics"></div>
+</section>
+
+</main></body></html>
