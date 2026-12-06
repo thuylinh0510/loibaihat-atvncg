@@ -85,7 +85,7 @@ get('back').addEventListener('click', () => {
   }
 });
 window.addEventListener('popstate', showPage);
-fetch('songs.json?v=52').then(response => {
+fetch('songs.json?v=53').then(response => {
   if (!response.ok) throw new Error('Song catalog unavailable');
   return response.json();
 }).then(data => {
