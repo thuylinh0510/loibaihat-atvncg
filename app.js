@@ -27,10 +27,10 @@ function render() {
     const name = document.createElement('span');
     name.className = 'name';
     name.textContent = song.title;
-    if (song.version) {
+    if (song.version || song.source) {
       const version = document.createElement('span');
       version.className = 'version';
-      version.textContent = song.version;
+      version.textContent = song.version || 'Lời trên Genius';
       name.append(version);
     }
     const chevron = document.createElement('span');
@@ -57,7 +57,16 @@ function showPage() {
   if (song) {
     get('title').textContent = song.title;
     get('version').textContent = song.version;
-    get('lyrics').textContent = song.lyrics;
+    const lyrics = get('lyrics');
+    const source = get('source-link');
+    lyrics.textContent = song.lyrics || '';
+    lyrics.hidden = !song.lyrics;
+    source.hidden = !song.source;
+    if (song.source) {
+      source.href = song.source;
+    } else {
+      source.removeAttribute('href');
+    }
     window.scrollTo(0, 0);
     get('title').focus({ preventScroll: true });
   } else if (selected) {
@@ -76,7 +85,7 @@ get('back').addEventListener('click', () => {
   }
 });
 window.addEventListener('popstate', showPage);
-fetch('songs.json').then(response => {
+fetch('songs.json?v=47').then(response => {
   if (!response.ok) throw new Error('Song catalog unavailable');
   return response.json();
 }).then(data => {

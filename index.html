@@ -14,8 +14,9 @@ header{padding:18px 0 23px}.show-logo{display:block;width:100%;height:auto;borde
 #clear{border:0;background:none;min-height:44px;min-width:44px;color:var(--muted);font-size:1.3rem}#count{color:var(--muted);font-size:.875rem;margin:24px 0 10px}ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .song{width:100%;display:flex;align-items:center;gap:12px;text-align:left;border:1px solid var(--line);border-radius:13px;background:var(--panel);min-height:58px;padding:9px 12px}.song:hover{border-color:var(--gold)}.note{color:var(--gold);background:#41251a;display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:9px}.name{font-weight:650;overflow-wrap:anywhere}.version{display:block;color:var(--muted);font-size:.8rem;font-weight:400;margin-top:3px}.chevron{margin-left:auto;color:var(--muted);font-size:1.4rem}
 .back{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 14px;background:var(--panel);color:var(--gold)}h2{font:700 clamp(1.9rem,8vw,3.2rem)/1.15 Georgia,serif;overflow-wrap:anywhere;margin:24px 0 12px}.lyrics{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1.0625rem;line-height:1.7;padding:16px 0;border-top:1px solid var(--line);margin-top:20px}.empty{color:var(--muted);line-height:1.6}[hidden]{display:none!important}
+.source-link{display:inline-flex;align-items:center;min-height:44px;margin-top:20px;padding:0 14px;border:1px solid var(--line);border-radius:10px;color:var(--gold);background:var(--panel)}
 </style>
-<script defer src="app.js"></script>
+<script defer src="app.js?v=47"></script>
 </head>
 <body><main>
 <section id="catalog">
@@ -26,6 +27,7 @@ header{padding:18px 0 23px}.show-logo{display:block;width:100%;height:auto;borde
 <section id="reader" hidden>
 <button id="back" class="back">Về danh sách</button>
 <h2 id="title" tabindex="-1"></h2><div id="version" class="version"></div><div id="lyrics" class="lyrics"></div>
+<a id="source-link" class="source-link" target="_blank" rel="noopener noreferrer" hidden>Đọc lời trên Genius</a>
 </section>
 
 </main></body></html>
